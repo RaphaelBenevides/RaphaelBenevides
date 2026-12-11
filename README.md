@@ -1,16 +1,36 @@
-## Hi there 👋
+## Olá, eu sou o Raphael 👋
 
-<!--
-**RaphaelBenevides/RaphaelBenevides** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores** (UNIP). Há mais de 3 anos trabalho com **suporte técnico de TI** e desenvolvi sozinho o site comercial da empresa onde trabalho.
 
-Here are some ideas to get you started:
+- 💻 Interesse em **Desenvolvimento Web**, **Suporte de TI** e **IA aplicada**
+- 📍 São Paulo, SP
+- 🌱 Estudando agora: TypeScript, React, Next.js e Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+
+### 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**ZippyWall**](https://github.com/RaphaelBenevides/zippywall) · [site](https://zippywall.com.br) | Site e catálogo digital de papel de parede, desenvolvido sozinho de ponta a ponta, com compra integrada ao Mercado Livre | Next.js, React, TypeScript, Tailwind |
+| [**Aqua Alert**](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) | Monitoramento de enchentes (Global Solution FIAP), com integração de APIs REST e CRUD — nota 90 | React, Vite, TypeScript, Tailwind |
+
+### 🧰 Suporte de TI
+
+Atendimento a usuários presencial e remoto (AnyDesk/TeamViewer), manutenção de computadores e impressoras, redes (TCP/IP, DNS, DHCP, Wi-Fi), Windows e Office.
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-benevides)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphael.benevides224@gmail.com)

@@ -1,8 +1,8 @@
 ## Olá, eu sou o Raphael 👋
 
-Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores** (UNIP). Há mais de 3 anos trabalho com **suporte técnico de TI** e desenvolvi sozinho o site comercial da empresa onde trabalho.
+Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores** (UNIP). Desenvolvi sozinho, de ponta a ponta, o site comercial da empresa onde trabalho e busco **estágio em Desenvolvimento Web e IA**.
 
-- 💻 Interesse em **Desenvolvimento Web**, **Suporte de TI** e **IA aplicada**
+- 💻 Interesse em **Desenvolvimento Web (front-end)** e **IA aplicada**
 - 📍 São Paulo, SP
 - 🌱 Estudando agora: TypeScript, React, Next.js e Python
 
@@ -25,10 +25,6 @@ Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Compu
 |---|---|---|
 | [**ZippyWall**](https://github.com/RaphaelBenevides/zippywall) · [site](https://zippywall.com.br) | Site e catálogo digital de papel de parede, desenvolvido sozinho de ponta a ponta, com compra integrada ao Mercado Livre | Next.js, React, TypeScript, Tailwind |
 | [**Aqua Alert**](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) | Monitoramento de enchentes (Global Solution FIAP), com integração de APIs REST e CRUD — nota 90 | React, Vite, TypeScript, Tailwind |
-
-### 🧰 Suporte de TI
-
-Atendimento a usuários presencial e remoto (AnyDesk/TeamViewer), manutenção de computadores e impressoras, redes (TCP/IP, DNS, DHCP, Wi-Fi), Windows e Office.
 
 ### 📫 Contato
 

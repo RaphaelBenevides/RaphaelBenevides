@@ -2,9 +2,9 @@
 
 Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores** (UNIP). Desenvolvi sozinho, de ponta a ponta, o site comercial da empresa onde trabalho e busco **estágio em Desenvolvimento Web e IA**.
 
-- 💻 Interesse em **Desenvolvimento Web (front-end)** e **IA aplicada**
+- 💻 Interesse em **Desenvolvimento Web full stack** (front-end e back-end com JavaScript/TypeScript) e **IA aplicada**
 - 📍 São Paulo, SP
-- 🌱 Estudando agora: TypeScript, React, Next.js e Python
+- 🌱 Estudando agora: TypeScript, React, Next.js, Node.js e Python
 
 ### 🛠️ Tecnologias
 
@@ -12,6 +12,7 @@ Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Compu
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)

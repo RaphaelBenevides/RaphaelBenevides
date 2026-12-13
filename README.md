@@ -26,6 +26,7 @@ Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Compu
 |---|---|---|
 | [**ZippyWall**](https://github.com/RaphaelBenevides/zippywall) · [site](https://zippywall.com.br) | Site e catálogo digital de papel de parede, desenvolvido sozinho de ponta a ponta, com compra integrada ao Mercado Livre | Next.js, React, TypeScript, Tailwind |
 | [**Aqua Alert**](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) | Monitoramento de enchentes (Global Solution FIAP), com integração de APIs REST e CRUD — nota 90 | React, Vite, TypeScript, Tailwind |
+| [**App Câmera Inteligente**](https://motion-race-31276970.figma.site/) · protótipo | App educacional (Challenge FIAP em parceria com a Jovi) em que o estudante fotografa o material de estudo e uma IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações | Figma, UX/UI, IA |
 
 ### 📫 Contato
 

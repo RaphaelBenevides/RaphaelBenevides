@@ -4,7 +4,7 @@
 
 Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores pela UNIP**.
 
-Desenvolvo aplicações web full stack e já coloquei no ar soluções comerciais reais, que construí sozinho do planejamento à publicação: catálogo digital, integração com APIs REST, banco de dados PostgreSQL e painel administrativo. Uso IA generativa no dia a dia do desenvolvimento e estudo aplicações de IA.
+Desenvolvo aplicações web full stack e já coloquei no ar soluções comerciais reais, que construí de forma independente, do planejamento à publicação: catálogo digital, integração com APIs REST, banco de dados PostgreSQL e painel administrativo. Uso IA generativa no dia a dia do desenvolvimento e estudo aplicações de IA.
 
 Busco **estágio em Software Engineering, Full Stack Development e Inteligência Artificial**.
 
@@ -27,15 +27,15 @@ Busco **estágio em Software Engineering, Full Stack Development e Inteligência
 ### Projetos em destaque
 
 #### [ZippyWall](https://github.com/RaphaelBenevides/zippywall) · [zippywall.com.br](https://zippywall.com.br)
-Site comercial e catálogo digital de papel de parede, **no ar e em uso pela empresa**. Desenvolvi sozinho, do planejamento à publicação.
+Site comercial e catálogo digital de papel de parede, **no ar e em uso pela empresa**. Desenvolvi de forma independente, do planejamento à publicação.
 - Catálogo com categorias, coleções, ambientes e busca
-- Página de produto com galeria, zoom e compra integrada ao **Mercado Livre**
+- Página de produto com galeria, zoom e direcionamento de compras ao **Mercado Livre**
 - Favoritos salvos no navegador e SEO com metadata, Open Graph e JSON-LD
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Zustand` · publicado na Hostinger
 
 #### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Global Solution FIAP
-Aplicação de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo. **Nota 90** em Web Development.
+Aplicação de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo. **Nota 90/100** em Web Development.
 - **CRUD completo** consumindo uma API REST (MockAPI)
 - Chuva e temperatura reais pela API Open-Meteo
 - Arquitetura em camadas: services, utils, custom hooks e 13 componentes reutilizáveis
@@ -61,7 +61,7 @@ Plataforma comercial para venda no atacado, com site público e painel administr
 
 - **Engenharia de Software** — FIAP · em andamento
 - **Tecnologia em Redes de Computadores** — UNIP · concluído
-- Cursos complementares de **AWS** e **Microsoft Azure**
+- Certificados de Cloud — Alura (nov/2026): [Começando em Cloud com **AWS**](https://cursos.alura.com.br/certificate/81bf52c6-d1ba-4432-8979-31dc0efadcb2) · [Computação em Nuvem com **Azure**](https://cursos.alura.com.br/certificate/bb89b59c-756d-428c-927a-b43f1466cabd) · [Google Cloud Storage](https://cursos.alura.com.br/certificate/2fddeabd-5038-4d35-8ff7-a2cc20874a17)
 
 ### Contato
 

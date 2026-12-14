@@ -1,34 +1,68 @@
-## Olá, eu sou o Raphael 👋
+# Raphael Benevides
 
-Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores** (UNIP). Desenvolvi sozinho, de ponta a ponta, o site comercial da empresa onde trabalho e busco **estágio em Desenvolvimento Web e IA**.
+**Software Engineering Student @ FIAP · Full Stack Development**
 
-- 💻 Interesse em **Desenvolvimento Web full stack** (front-end e back-end com JavaScript/TypeScript) e **IA aplicada**
-- 📍 São Paulo, SP
-- 🌱 Estudando agora: TypeScript, React, Next.js, Node.js e Python
+Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores pela UNIP**.
 
-### 🛠️ Tecnologias
+Desenvolvo aplicações web full stack e já coloquei no ar soluções comerciais reais, que construí sozinho do planejamento à publicação: catálogo digital, integração com APIs REST, banco de dados PostgreSQL e painel administrativo. Uso IA generativa no dia a dia do desenvolvimento e estudo aplicações de IA.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+Busco **estágio em Software Engineering, Full Stack Development e Inteligência Artificial**.
 
-### 🚀 Projetos em destaque
+📍 São Paulo, SP
 
-| Projeto | Descrição | Stack |
+---
+
+### Tecnologias
+
+| Área | Uso em projetos | Estudando |
 |---|---|---|
-| [**ZippyWall**](https://github.com/RaphaelBenevides/zippywall) · [site](https://zippywall.com.br) | Site e catálogo digital de papel de parede, desenvolvido sozinho de ponta a ponta, com compra integrada ao Mercado Livre | Next.js, React, TypeScript, Tailwind |
-| [**Aqua Alert**](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) | Monitoramento de enchentes (Global Solution FIAP), com integração de APIs REST e CRUD — nota 90 | React, Vite, TypeScript, Tailwind |
-| [**App Câmera Inteligente**](https://motion-race-31276970.figma.site/) · protótipo | App educacional (Challenge FIAP em parceria com a Jovi) em que o estudante fotografa o material de estudo e uma IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações | Figma, UX/UI, IA |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white) | |
+| **Backend & Database** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) ![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat) | |
+| **Cloud & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat) |
+| **Design & AI** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![UX/UI](https://img.shields.io/badge/UX%2FUI-555555?style=flat) ![Generative AI](https://img.shields.io/badge/Generative_AI-555555?style=flat) | |
 
-### 📫 Contato
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-benevides)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphael.benevides224@gmail.com)
+### Projetos em destaque
+
+#### [ZippyWall](https://github.com/RaphaelBenevides/zippywall) · [zippywall.com.br](https://zippywall.com.br)
+Site comercial e catálogo digital de papel de parede, **no ar e em uso pela empresa**. Desenvolvi sozinho, do planejamento à publicação.
+- Catálogo com categorias, coleções, ambientes e busca
+- Página de produto com galeria, zoom e compra integrada ao **Mercado Livre**
+- Favoritos salvos no navegador e SEO com metadata, Open Graph e JSON-LD
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Zustand` · publicado na Hostinger
+
+#### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Global Solution FIAP
+Aplicação de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo. **Nota 90** em Web Development.
+- **CRUD completo** consumindo uma API REST (MockAPI)
+- Chuva e temperatura reais pela API Open-Meteo
+- Arquitetura em camadas: services, utils, custom hooks e 13 componentes reutilizáveis
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `Axios` · deploy na Vercel · fui o responsável pelo front-end e pela integração web do grupo
+
+#### [App Câmera Inteligente](https://motion-race-31276970.figma.site/) — Challenge FIAP em parceria com a Jovi
+Protótipo de app educacional: o estudante fotografa o material de estudo e a IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações.
+
+`Figma` `UX/UI` `Prototipagem` · protótipo navegável
+
+#### Plataforma B2B de adesivos industriais — *em desenvolvimento*
+Plataforma comercial para venda no atacado, com site público e painel administrativo. Desenvolvimento full stack, front-end, API e banco de dados. Repositório privado por enquanto.
+- Catálogo de produtos com **visualização interativa em 3D** e pedido de cotação
+- Painel administrativo: pipeline comercial, clientes, controle de estoque por lote e validade, propostas em PDF, perfis de acesso e relatórios
+- API REST própria com autenticação JWT e banco **PostgreSQL** (Neon)
+
+`Next.js` `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Three.js`
+
+---
+
+### Formação
+
+- **Engenharia de Software** — FIAP · em andamento
+- **Tecnologia em Redes de Computadores** — UNIP · concluído
+- Cursos complementares de **AWS** e **Microsoft Azure**
+
+### Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/raphael-benevides) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphael.benevides224@gmail.com) [![Portfólio](https://img.shields.io/badge/zippywall.com.br-555555?style=flat&logo=googlechrome&logoColor=white)](https://zippywall.com.br)

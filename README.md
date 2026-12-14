@@ -61,7 +61,8 @@ Plataforma comercial para venda no atacado, com site público e painel administr
 
 - **Engenharia de Software** — FIAP · em andamento
 - **Tecnologia em Redes de Computadores** — UNIP · concluído
-- Certificados de Cloud — Alura (nov/2026): [Começando em Cloud com **AWS**](https://cursos.alura.com.br/certificate/81bf52c6-d1ba-4432-8979-31dc0efadcb2) · [Computação em Nuvem com **Azure**](https://cursos.alura.com.br/certificate/bb89b59c-756d-428c-927a-b43f1466cabd) · [Google Cloud Storage](https://cursos.alura.com.br/certificate/2fddeabd-5038-4d35-8ff7-a2cc20874a17)
+- Certificados de Cloud — Alura (nov/2026): [Começando em Cloud com **AWS**](https://cursos.alura.com.br/certificate/81bf52c6-d1ba-4432-8979-31dc0efadcb2) (8h) · [Computação em Nuvem com **Azure**](https://cursos.alura.com.br/certificate/bb89b59c-756d-428c-927a-b43f1466cabd) (20h) · [Google Cloud Storage](https://cursos.alura.com.br/certificate/2fddeabd-5038-4d35-8ff7-a2cc20874a17) (5h)
+- Certificado [Git e GitHub: compartilhando e colaborando em projetos](https://cursos.alura.com.br/certificate/054713e6-91a3-4bca-b18a-be6aa365dec4) — Alura (jun/2026, 8h)
 
 ### Contato
 

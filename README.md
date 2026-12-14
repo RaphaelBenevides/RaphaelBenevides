@@ -14,13 +14,13 @@ Busco **estágio em Software Engineering, Full Stack Development e Inteligência
 
 ### Tecnologias
 
-| Área | Uso em projetos | Estudando |
+| Área | Uso em projetos | Estudando / cursos |
 |---|---|---|
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white) | |
-| **Backend & Database** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) ![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat) | |
-| **Cloud & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat) |
-| **Design & AI** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![UX/UI](https://img.shields.io/badge/UX%2FUI-555555?style=flat) ![Generative AI](https://img.shields.io/badge/Generative_AI-555555?style=flat) | |
+| **Programming Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) |
+| **Web Development** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white) | |
+| **Backend & Databases** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat&logo=neon&logoColor=black) ![REST APIs](https://img.shields.io/badge/REST_APIs-555555?style=flat) | |
+| **Cloud & Developer Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat) |
+| **Design & Applied AI** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![UX/UI](https://img.shields.io/badge/UX%2FUI-555555?style=flat) ![Generative AI](https://img.shields.io/badge/Generative_AI-555555?style=flat) | |
 
 ---
 
@@ -43,7 +43,7 @@ Aplicação de monitoramento de enchentes que classifica o risco em Normal, Aten
 `React` `TypeScript` `Vite` `Tailwind CSS` `Axios` · deploy na Vercel · fui o responsável pelo front-end e pela integração web do grupo
 
 #### [App Câmera Inteligente](https://motion-race-31276970.figma.site/) — Challenge FIAP em parceria com a Jovi
-Protótipo de app educacional: o estudante fotografa o material de estudo e a IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações.
+Proposta de app educacional em que o estudante fotografa o material de estudo e uma IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações. A IA faz parte da proposta da solução; o protótipo cobre a experiência do usuário, sem modelo implementado.
 
 `Figma` `UX/UI` `Prototipagem` · protótipo navegável
 
@@ -65,4 +65,4 @@ Plataforma comercial para venda no atacado, com site público e painel administr
 
 ### Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/raphael-benevides) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphael.benevides224@gmail.com) [![Portfólio](https://img.shields.io/badge/zippywall.com.br-555555?style=flat&logo=googlechrome&logoColor=white)](https://zippywall.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/raphael-benevides) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:raphael.benevides224@gmail.com)

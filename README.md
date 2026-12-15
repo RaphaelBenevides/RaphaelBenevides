@@ -26,14 +26,14 @@ Busco **estágio em Software Engineering, Full Stack Development e Inteligência
 
 ### Projetos em destaque
 
-#### [QRU Adesivos — Plataforma B2B](https://github.com/RaphaelBenevides/qru-adesivos-case) — *em desenvolvimento*
-Plataforma comercial para venda de adesivos industriais no atacado, com site público e painel administrativo. Desenvolvimento full stack: front-end, API e banco de dados. Código-fonte privado; case público com telas e arquitetura.
+#### [QRU Adesivos — Plataforma B2B](https://github.com/RaphaelBenevides/qru-adesivos-case) · [qruadesivos.com.br](https://qruadesivos.com.br)
+Plataforma comercial para venda de adesivos industriais no atacado, com site público e painel administrativo, **no ar e em uso pela empresa**. Desenvolvimento full stack: front-end, API e banco de dados. Código-fonte privado; case público com telas e arquitetura.
 - Catálogo de produtos com **visualização interativa em 3D** e pedido de cotação
 - Painel administrativo: pipeline comercial, clientes, controle de estoque por lote e validade, propostas em PDF, perfis de acesso e relatórios
 - API REST própria com autenticação JWT e banco **PostgreSQL** (Neon)
 - Auditoria de segurança baseada no **OWASP Top 10**, com **57 testes automatizados**
 
-`Next.js` `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Three.js` `Vitest`
+`Next.js` `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Three.js` `Vitest` · publicado na Hostinger
 
 #### [ZippyWall](https://github.com/RaphaelBenevides/zippywall) · [zippywall.com.br](https://zippywall.com.br)
 Site comercial e catálogo digital de papel de parede, **no ar e em uso pela empresa**. Desenvolvi de forma independente, do planejamento à publicação.

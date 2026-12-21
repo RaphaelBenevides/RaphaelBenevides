@@ -71,6 +71,7 @@ Proposta de app educacional em que o estudante fotografa o material de estudo e 
 - Certificados de Cloud — Alura (nov/2026): [Começando em Cloud com **AWS**](https://cursos.alura.com.br/certificate/81bf52c6-d1ba-4432-8979-31dc0efadcb2) (8h) · [Computação em Nuvem com **Azure**](https://cursos.alura.com.br/certificate/bb89b59c-756d-428c-927a-b43f1466cabd) (20h) · [Google Cloud Storage](https://cursos.alura.com.br/certificate/2fddeabd-5038-4d35-8ff7-a2cc20874a17) (5h)
 - Certificado [Git e GitHub: compartilhando e colaborando em projetos](https://cursos.alura.com.br/certificate/054713e6-91a3-4bca-b18a-be6aa365dec4) — Alura (jun/2026, 8h)
 - Certificado **Capacitação em Inteligência Artificial** — Eureca, em parceria com o MIT e a CNEX (dez/2026, 2h)
+- Certificado **Python Development (Nano Course)** — FIAP (mai/2026, 80h) · [validar](https://on.fiap.com.br/validar-certificado/) com a chave `09C1B416F43D83D84669DB7D7379E03F`
 
 ### Contato
 

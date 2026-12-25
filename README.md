@@ -2,11 +2,11 @@
 
 **Software Engineering Student @ FIAP · Full Stack Development**
 
-Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Computadores pela UNIP**.
+Graduando em **Engenharia de Software pela FIAP** (conclusão prevista em dez/2029) e **tecnólogo em Redes de Computadores pela UNIP**.
 
-Desenvolvo sistemas full stack, com back-end, APIs e banco de dados, e já coloquei no ar soluções comerciais reais, que construí de forma independente, do planejamento à publicação: catálogo digital, integração com APIs REST, banco de dados PostgreSQL e painel administrativo. Uso IA generativa no dia a dia do desenvolvimento e estudo aplicações de IA.
+Desenvolvo software full stack aplicado ao negócio, com dois sistemas em produção e resultados em vendas e no atendimento a clientes. Utilizo IA generativa como apoio para programar, testar e documentar, com validação dos resultados.
 
-Busco **estágio em Desenvolvimento de Software, Inteligência Artificial e Cibersegurança**.
+Busco **estágio em desenvolvimento de software ou inteligência artificial**, com interesse em cibersegurança.
 
 📍 São Paulo, SP
 
@@ -31,7 +31,7 @@ Busco **estágio em Desenvolvimento de Software, Inteligência Artificial e Cibe
 ### Projetos em destaque
 
 #### [QRU Adesivos — Plataforma B2B](https://github.com/RaphaelBenevides/qru-adesivos-case) · [qruadesivos.com.br](https://qruadesivos.com.br)
-Plataforma comercial para venda de adesivos industriais no atacado, com site público e painel administrativo, **no ar e em uso pela empresa**. Desenvolvimento full stack: front-end, API e banco de dados. Código-fonte privado; case público com telas e arquitetura.
+Plataforma de gestão comercial com CRM, controle de estoque e propostas em PDF, **no ar e em uso pela empresa**. Responsável pelo projeto completo, do levantamento de requisitos com as áreas de negócio à publicação, no front-end e no back-end. **Resultado: redução de cerca de 20% no tempo de resposta aos clientes**, segundo o time comercial. Código-fonte privado; case público com telas e arquitetura.
 - Catálogo de produtos com **visualização interativa em 3D** e pedido de cotação
 - Painel administrativo: pipeline comercial, clientes, controle de estoque por lote e validade, propostas em PDF, perfis de acesso e relatórios
 - API REST própria com autenticação JWT e banco **PostgreSQL** (Neon)
@@ -40,7 +40,7 @@ Plataforma comercial para venda de adesivos industriais no atacado, com site pú
 `Next.js` `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Three.js` `Vitest` · publicado na Hostinger
 
 #### [ZippyWall](https://github.com/RaphaelBenevides/zippywall) · [zippywall.com.br](https://zippywall.com.br)
-Site comercial e catálogo digital de papel de parede, **no ar e em uso pela empresa**. Desenvolvi de forma independente, do planejamento à publicação.
+Catálogo digital de papel de parede com 42 produtos e compra direcionada ao Mercado Livre, **no ar e em uso pela empresa**. Desenvolvido de ponta a ponta. **Resultado: contribuição para um aumento de cerca de 27% nas vendas**, segundo o time comercial.
 - Catálogo com categorias, coleções, ambientes e busca
 - Página de produto com galeria, zoom e direcionamento de compras ao **Mercado Livre**
 - Favoritos salvos no navegador e SEO com metadata, Open Graph e JSON-LD
@@ -48,17 +48,17 @@ Site comercial e catálogo digital de papel de parede, **no ar e em uso pela emp
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Zustand` · publicado na Hostinger
 
-#### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Global Solution FIAP
-Aplicação de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo. **Nota 90/100** em Web Development.
+#### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Projeto Interdisciplinar FIAP (Global Solution)
+Sistema de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo, desenvolvido em equipe de 5 pessoas. Responsável pela aplicação em TypeScript e React. **Nota 90/100**.
 - **CRUD completo** consumindo uma API REST (MockAPI)
 - Chuva e temperatura reais pela API Open-Meteo
 - Arquitetura em camadas: services, utils, custom hooks e 13 componentes reutilizáveis
 - Testes automatizados (Vitest) e CI no GitHub Actions
 
-`React` `TypeScript` `Vite` `Tailwind CSS` `Axios` · deploy na Vercel · fui o responsável pelo front-end e pela integração web do grupo
+`React` `TypeScript` `Vite` `Tailwind CSS` `Axios` · deploy na Vercel
 
-#### [App Câmera Inteligente](https://motion-race-31276970.figma.site/) — Challenge FIAP em parceria com a Jovi
-Proposta de app educacional em que o estudante fotografa o material de estudo e uma IA organiza tudo por matéria. Fiz o design completo: telas, fluxo de navegação e interações. A IA faz parte da proposta da solução; o protótipo cobre a experiência do usuário, sem modelo implementado.
+#### [NexusCam](https://motion-race-31276970.figma.site/) — Challenge FIAP com a Jovi
+Protótipo, em grupo, de app que usa IA para organizar o material de estudo por matéria. Responsável pelo design no Figma: telas, fluxo de navegação e interações. **2º lugar e classificado para a segunda fase**. A IA faz parte da proposta; o protótipo cobre a experiência do usuário, sem modelo implementado.
 
 `Figma` `UX/UI` `Prototipagem` · protótipo navegável
 

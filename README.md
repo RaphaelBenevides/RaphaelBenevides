@@ -49,7 +49,7 @@ Catálogo digital de papel de parede com 42 produtos e compra direcionada ao Mer
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Zustand` · publicado na Hostinger
 
 #### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Projeto Interdisciplinar FIAP (Global Solution)
-Sistema de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo, desenvolvido em equipe de 5 pessoas. Responsável pela aplicação em TypeScript e React. **Nota 90/100**.
+Sistema de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo, desenvolvido em equipe de 5 pessoas. Responsável pela aplicação em TypeScript e React.
 - **CRUD completo** consumindo uma API REST (MockAPI)
 - Chuva e temperatura reais pela API Open-Meteo
 - Arquitetura em camadas: services, utils, custom hooks e 13 componentes reutilizáveis

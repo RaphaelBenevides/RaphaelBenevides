@@ -6,7 +6,7 @@ Estudante de **Engenharia de Software na FIAP** e **Tecnólogo em Redes de Compu
 
 Desenvolvo aplicações web full stack e já coloquei no ar soluções comerciais reais, que construí de forma independente, do planejamento à publicação: catálogo digital, integração com APIs REST, banco de dados PostgreSQL e painel administrativo. Uso IA generativa no dia a dia do desenvolvimento e estudo aplicações de IA.
 
-Busco **estágio em Software Engineering, Full Stack Development e Inteligência Artificial**.
+Busco **estágio em Desenvolvimento de Software, Inteligência Artificial e Cibersegurança**.
 
 📍 São Paulo, SP
 

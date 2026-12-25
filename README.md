@@ -31,7 +31,7 @@ Busco **estágio em desenvolvimento de software ou inteligência artificial**, c
 ### Projetos em destaque
 
 #### [QRU Adesivos — Plataforma B2B](https://github.com/RaphaelBenevides/qru-adesivos-case) · [qruadesivos.com.br](https://qruadesivos.com.br)
-Plataforma de gestão comercial com CRM, controle de estoque e propostas em PDF, **no ar e em uso pela empresa**. Responsável pelo projeto completo, do levantamento de requisitos com as áreas de negócio à publicação, no front-end e no back-end. **Resultado: redução de cerca de 20% no tempo de resposta aos clientes**, segundo o time comercial. Código-fonte privado; case público com telas e arquitetura.
+Plataforma de gestão comercial que centraliza cotações, clientes, estoque e propostas da empresa. Em produção, **reduziu em cerca de 20% o tempo de resposta aos clientes**, segundo o time comercial. Responsável pelo projeto completo, do levantamento de requisitos à publicação. Código-fonte privado; case público com telas e arquitetura.
 - Catálogo de produtos com **visualização interativa em 3D** e pedido de cotação
 - Painel administrativo: pipeline comercial, clientes, controle de estoque por lote e validade, propostas em PDF, perfis de acesso e relatórios
 - API REST própria com autenticação JWT e banco **PostgreSQL** (Neon)
@@ -40,7 +40,7 @@ Plataforma de gestão comercial com CRM, controle de estoque e propostas em PDF,
 `Next.js` `React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Three.js` `Vitest` · publicado na Hostinger
 
 #### [ZippyWall](https://github.com/RaphaelBenevides/zippywall) · [zippywall.com.br](https://zippywall.com.br)
-Catálogo digital de papel de parede com 42 produtos e compra direcionada ao Mercado Livre, **no ar e em uso pela empresa**. Desenvolvido de ponta a ponta. **Resultado: contribuição para um aumento de cerca de 27% nas vendas**, segundo o time comercial.
+Catálogo digital que apresenta os 42 produtos da marca e direciona a compra para o Mercado Livre. Em produção, **contribuiu para um aumento de cerca de 27% nas vendas**, segundo o time comercial. Responsável pelo planejamento, desenvolvimento e publicação.
 - Catálogo com categorias, coleções, ambientes e busca
 - Página de produto com galeria, zoom e direcionamento de compras ao **Mercado Livre**
 - Favoritos salvos no navegador e SEO com metadata, Open Graph e JSON-LD
@@ -49,7 +49,7 @@ Catálogo digital de papel de parede com 42 produtos e compra direcionada ao Mer
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Zustand` · publicado na Hostinger
 
 #### [Aqua Alert](https://github.com/RaphaelBenevides/aqua-alert) · [demo](https://aqua-alert-vert.vercel.app) — Projeto Interdisciplinar FIAP (Global Solution)
-Sistema de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo, desenvolvido em equipe de 5 pessoas. Responsável pela aplicação em TypeScript e React.
+Projeto Interdisciplinar da FIAP (Engenharia de Software), em equipe de 5 pessoas: sistema de monitoramento de enchentes que classifica o risco em Normal, Atenção ou Perigo, a partir do nível da água e da chuva. Responsável pela aplicação em TypeScript e React.
 - **CRUD completo** consumindo uma API REST (MockAPI)
 - Chuva e temperatura reais pela API Open-Meteo
 - Arquitetura em camadas: services, utils, custom hooks e 13 componentes reutilizáveis
@@ -58,7 +58,7 @@ Sistema de monitoramento de enchentes que classifica o risco em Normal, Atençã
 `React` `TypeScript` `Vite` `Tailwind CSS` `Axios` · deploy na Vercel
 
 #### [NexusCam](https://motion-race-31276970.figma.site/) — Challenge FIAP com a Jovi
-Protótipo, em grupo, de app que usa IA para organizar o material de estudo por matéria. Responsável pelo design no Figma: telas, fluxo de navegação e interações. **2º lugar e classificado para a segunda fase**. A IA faz parte da proposta; o protótipo cobre a experiência do usuário, sem modelo implementado.
+Protótipo de aplicativo que usa IA para organizar o material de estudo por matéria, criado em grupo no Challenge FIAP com a Jovi. **2º lugar e classificado para a segunda fase**. Responsável pelo design da experiência no Figma. A IA faz parte da proposta; o protótipo cobre a experiência do usuário, sem modelo implementado.
 
 `Figma` `UX/UI` `Prototipagem` · protótipo navegável
 
